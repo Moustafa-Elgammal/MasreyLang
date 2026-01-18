@@ -1,0 +1,53 @@
+// مثال 1: تعريف متغيرات وطباعة بسيطة
+keda x = 42
+keda y = 15
+keda sum = x + y
+keda diff = x - y
+keda msg = "مرحبا بالعالم"
+
+qol msg
+qol "x = "
+qol x
+qol "y = "
+qol y
+qol "sum = "
+qol sum
+qol "الفرق = "
+qol diff
+
+
+// مثال 2: شرط if-else بسيط
+keda temp = 32
+
+law (temp > 30) {
+    qol "الجو حار جدا"
+} wla {
+    qol "الجو معتدل أو بارد"
+}
+
+qol "انتهى قياس الحرارة"
+
+
+// مثال 3: شرط مع متغير محسوب
+keda points = 85
+keda min_pass = 60
+
+law (points >= min_pass) {
+    qol "نجحت"
+} wla {
+    qol "للأسف رسبت"
+}
+
+
+keda grade = points - min_pass
+
+law (grade >= 30) {
+    qol "درجتك ممتازة"
+} wla law (grade >= 10) {
+    qol "درجتك جيدة"
+} wla {
+    qol "درجتك ضعيفة"
+}
+
+
+qol "انتهت البرنامج بنجاح"
